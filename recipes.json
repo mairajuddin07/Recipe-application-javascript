@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Chicken Biryani",
+    "ingredients": ["Chicken", "Rice", "Spices", "Yogurt"],
+    "instructions": "Cook chicken with spices. Add rice. Simmer until done.",
+    "descriptions": "A flavorful and aromatic South Asian dish made by layering marinated chicken with fragrant basmati rice and spices."
+  },
+  {
+    "title": "Pasta Alfredo",
+    "ingredients": ["Pasta", "Cream", "Cheese", "Garlic"],
+    "instructions": "Boil pasta. Cook sauce. Mix and serve.",
+    "descriptions": "A creamy Italian pasta dish made with butter, heavy cream, and parmesan cheese, perfect for comfort food lovers."
+  },
+  {
+    "title": "Vegetable Stir Fry",
+    "ingredients": ["Carrots", "Peppers", "Broccoli", "Soy Sauce"],
+    "instructions": "Stir fry veggies. Add sauce. Serve hot.",
+    "descriptions": "A quick and healthy Asian-inspired dish full of colorful vegetables sautéed in soy sauce."
+  },
+  {
+    "title": "Beef Tacos",
+    "ingredients": ["Beef", "Taco Shells", "Lettuce", "Cheese", "Tomato"],
+    "instructions": "Cook beef with seasoning. Fill tacos with ingredients and serve.",
+    "descriptions": "Crispy taco shells filled with seasoned ground beef and topped with fresh veggies and cheese."
+  },
+  {
+    "title": "Fruit Salad",
+    "ingredients": ["Apple", "Banana", "Grapes", "Orange", "Honey"],
+    "instructions": "Chop fruits. Mix with honey and chill before serving.",
+    "descriptions": "A refreshing and sweet mix of seasonal fruits tossed in honey for a healthy snack or dessert."
+  },
+  {
+    "title": "Grilled Cheese Sandwich",
+    "ingredients": ["Bread", "Cheddar Cheese", "Butter"],
+    "instructions": "Butter bread, add cheese, and grill until golden brown.",
+    "descriptions": "A classic sandwich made with crispy golden bread and gooey melted cheese inside."
+  },
+  {
+    "title": "Omelette",
+    "ingredients": ["Eggs", "Salt", "Pepper", "Onion", "Tomato"],
+    "instructions": "Beat eggs, add veggies, and cook until set.",
+    "descriptions": "A fluffy egg-based dish filled with your favorite vegetables, perfect for breakfast or brunch."
+  },
+  {
+    "title": "Paneer Tikka",
+    "ingredients": ["Paneer", "Yogurt", "Spices", "Capsicum", "Onion"],
+    "instructions": "Marinate paneer, grill with veggies, and serve hot.",
+    "descriptions": "Chunks of paneer marinated in spicy yogurt and grilled with bell peppers and onions."
+  },
+  {
+    "title": "Mango Smoothie",
+    "ingredients": ["Mango", "Milk", "Honey", "Ice"],
+    "instructions": "Blend all ingredients until smooth and serve chilled.",
+    "descriptions": "A thick, tropical smoothie made from ripe mangoes blended with milk and honey."
+  },
+  {
+    "title": "Chicken Curry",
+    "ingredients": ["Chicken", "Onion", "Tomato", "Spices", "Oil"],
+    "instructions": "Cook onions and spices, add chicken, simmer until done.",
+    "descriptions": "A spicy and savory curry dish made with tender chicken pieces simmered in a rich gravy."
+  },
+  {
+    "title": "Fried Rice",
+    "ingredients": ["Rice", "Eggs", "Vegetables", "Soy Sauce"],
+    "instructions": "Stir fry rice with vegetables and scrambled eggs.",
+    "descriptions": "A delicious way to use leftover rice, stir-fried with vegetables, eggs, and soy sauce."
+  },
+  {
+    "title": "Tomato Soup",
+    "ingredients": ["Tomatoes", "Garlic", "Onion", "Cream", "Salt"],
+    "instructions": "Cook tomatoes with garlic and onion, blend, and simmer with cream.",
+    "descriptions": "A creamy and comforting tomato-based soup perfect for cold days."
+  },
+  {
+    "title": "Spaghetti Bolognese",
+    "ingredients": ["Spaghetti", "Minced Meat", "Tomato Sauce", "Onions"],
+    "instructions": "Cook meat with sauce and serve over spaghetti.",
+    "descriptions": "A traditional Italian dish with a rich meat sauce served over pasta."
+  },
+  {
+    "title": "Chana Masala",
+    "ingredients": ["Chickpeas", "Onion", "Tomato", "Spices"],
+    "instructions": "Cook chickpeas with spicy tomato-onion gravy.",
+    "descriptions": "A flavorful North Indian dish made with chickpeas simmered in a spiced gravy."
+  },
+  {
+    "title": "Pancakes",
+    "ingredients": ["Flour", "Eggs", "Milk", "Sugar", "Baking Powder"],
+    "instructions": "Mix ingredients and cook on a griddle until golden.",
+    "descriptions": "Fluffy and light pancakes perfect for breakfast, served with syrup or fruit."
+  },
+  {
+    "title": "Butter Chicken",
+    "ingredients": ["Chicken", "Butter", "Tomato", "Cream", "Spices"],
+    "instructions": "Cook chicken in tomato cream sauce with spices.",
+    "descriptions": "A rich and creamy Indian curry known for its buttery tomato sauce and tender chicken."
+  },
+  {
+    "title": "Greek Salad",
+    "ingredients": ["Cucumber", "Tomato", "Feta Cheese", "Olives", "Onion"],
+    "instructions": "Chop vegetables, mix with feta and olives, drizzle with dressing.",
+    "descriptions": "A refreshing Mediterranean salad made with crisp veggies and tangy feta cheese."
+  },
+  {
+    "title": "Egg Fried Rice",
+    "ingredients": ["Rice", "Eggs", "Carrots", "Peas", "Soy Sauce"],
+    "instructions": "Scramble eggs, stir fry with rice and vegetables.",
+    "descriptions": "A quick and tasty dish with fluffy rice, scrambled eggs, and mixed veggies."
+  },
+  {
+    "title": "Masala Dosa",
+    "ingredients": ["Dosa Batter", "Potato", "Spices", "Onion"],
+    "instructions": "Cook dosa, fill with spiced mashed potatoes, and fold.",
+    "descriptions": "A crispy South Indian crepe filled with spiced mashed potatoes."
+  },
+  {
+    "title": "Chocolate Mug Cake",
+    "ingredients": ["Flour", "Cocoa Powder", "Sugar", "Milk", "Oil"],
+    "instructions": "Mix in mug, microwave for 2 minutes.",
+    "descriptions": "A quick and indulgent dessert made in a mug in just minutes."
+  },
+  {
+    "title": "Cucumber Raita",
+    "ingredients": ["Yogurt", "Cucumber", "Salt", "Cumin"],
+    "instructions": "Grate cucumber, mix with yogurt and spices.",
+    "descriptions": "A cooling yogurt-based side dish with grated cucumber and roasted cumin."
+  },
+  {
+    "title": "Garlic Bread",
+    "ingredients": ["Bread", "Garlic", "Butter", "Parsley"],
+    "instructions": "Spread garlic butter on bread and bake.",
+    "descriptions": "Crispy bread slices topped with garlic-infused butter and herbs."
+  },
+  {
+    "title": "Aloo Paratha",
+    "ingredients": ["Wheat Flour", "Potatoes", "Spices", "Ghee"],
+    "instructions": "Stuff dough with mashed potato, roll, and cook on tawa.",
+    "descriptions": "A stuffed Indian flatbread filled with spicy mashed potatoes, served with butter or curd."
+  },
+  {
+    "title": "Vegetable Soup",
+    "ingredients": ["Carrots", "Beans", "Cabbage", "Salt", "Pepper"],
+    "instructions": "Boil all vegetables, season, and simmer.",
+    "descriptions": "A healthy and warm soup loaded with mixed vegetables and mild seasoning."
+  },
+  {
+    "title": "French Toast",
+    "ingredients": ["Bread", "Eggs", "Milk", "Sugar", "Cinnamon"],
+    "instructions": "Dip bread in egg mixture and fry until golden.",
+    "descriptions": "Sweet and crispy toast made by frying egg-soaked bread slices, usually served with syrup."
+  }
+]

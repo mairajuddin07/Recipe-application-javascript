@@ -1,0 +1,102 @@
+/* Gradient background for the full page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, black, #1f1f2e, #3a3a50, #1d4e89, #00bfff);
+    color: white;
+}
+
+/* Header styles */
+header {
+    padding: 20px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Search box */
+.search-form-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-form-container input {
+    padding: 10px;
+    width: 250px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.search-form-container button {
+    padding: 10px 20px;
+    background: #00bfff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.search-form-container button:hover {
+    background: #1d4e89;
+    color: white;
+}
+
+/* Main content */
+main {
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section headings */
+.search-results-heading,
+#recipedetails h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #00bfff;
+    padding-bottom: 5px;
+}
+
+/* List styling */
+#recipe-list {
+    list-style: none;
+    padding: 0;
+}
+
+#recipe-list li {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 10px 0;
+    padding: 10px;
+    border-left: 5px solid #00bfff;
+    border-radius: 5px;
+}
+
+/* Recipe details box */
+#recipeDetailsContainer {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #00bfff;
+}
